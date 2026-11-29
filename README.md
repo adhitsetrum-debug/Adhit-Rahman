@@ -42,5 +42,5 @@ V_n=I×R_n
 21. Selesai.
 
 Flowchart
-alt="image" src="https://github.com/user-attachments/assets/bbcc50b6-3273-4f67-a126-95db451ac25d" />
+<img width="953" height="1454" alt="image" src="https://github.com/user-attachments/assets/0bf74ba4-e7e1-463f-8822-89502ddaa262" />
 
