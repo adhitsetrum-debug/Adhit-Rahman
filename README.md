@@ -32,9 +32,9 @@ Algoritma
 13.	Setelah semua nilai resistor dimasukkan, masukkan nilai tegangan sumber.
 14.	Periksa nilai tegangan sumber. Jika nilai kurang dari atau sama dengan 0, tampilkan pesan kesalahan dan minta pengguna memasukkan nilai kembali.
 15.	Hitung kuat arus rangkaian menggunakan rumus:
-I=V/R_"total"  
+I=V/R"total"  
 16.	Hitung tegangan pada setiap resistor menggunakan rumus:
-V_n=I×R_n
+Vn=I×Rn
 17.	Tampilkan hasil perhitungan berupa jumlah resistor, nilai setiap resistor, resistansi total, tegangan sumber, kuat arus, dan tegangan pada masing-masing resistor.
 18.	Jika pengguna memilih menu 2, tampilkan informasi program beserta rumus perhitungan rangkaian resistor seri.
 19.	Jika pengguna memilih menu 1 atau 2, tampilkan kembali menu utama agar pengguna dapat memilih proses berikutnya.
