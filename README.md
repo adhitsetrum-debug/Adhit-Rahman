@@ -27,19 +27,19 @@ Algoritma
 7. Siapkan tempat penyimpanan nilai resistor dalam bentuk array sesuai jumlah yang dimasukkan.
 8. Atur nilai awal resistansi total menjadi 0.
 9. Masukkan nilai setiap resistor secara berurutan, mulai dari resistor pertama hingga resistor terakhir.
-10.Periksa setiap nilai resistor. Jika nilai kurang dari atau sama dengan 0, tampilkan pesan kesalahan dan minta pengguna memasukkan nilai kembali.
-11.Tambahkan setiap nilai resistor ke dalam resistansi total menggunakan perulangan.
-12.Setelah semua nilai resistor dimasukkan, masukkan nilai tegangan sumber.
-13.Periksa nilai tegangan sumber. Jika nilai kurang dari atau sama dengan 0, tampilkan pesan kesalahan dan minta pengguna memasukkan nilai kembali.
-14.Hitung kuat arus rangkaian menggunakan rumus:
+10.	Periksa setiap nilai resistor. Jika nilai kurang dari atau sama dengan 0, tampilkan pesan kesalahan dan minta pengguna memasukkan nilai kembali.
+11.	Tambahkan setiap nilai resistor ke dalam resistansi total menggunakan perulangan.
+12.	Setelah semua nilai resistor dimasukkan, masukkan nilai tegangan sumber.
+13.	Periksa nilai tegangan sumber. Jika nilai kurang dari atau sama dengan 0, tampilkan pesan kesalahan dan minta pengguna memasukkan nilai kembali.
+14.	Hitung kuat arus rangkaian menggunakan rumus:
                   I=V/R"total"  
-15.Hitung tegangan pada setiap resistor menggunakan rumus:
+15.	Hitung tegangan pada setiap resistor menggunakan rumus:
                    Vn=I×Rn
-16.Tampilkan hasil perhitungan berupa jumlah resistor, nilai setiap resistor, resistansi total, tegangan sumber, kuat arus, dan tegangan pada masing-masing resistor.
-     Jika pengguna memilih menu 2, tampilkan informasi program beserta rumus perhitungan rangkaian resistor seri.
+16.	Tampilkan hasil perhitungan berupa jumlah resistor, nilai setiap resistor, resistansi total, tegangan sumber, kuat arus, dan tegangan pada masing-masing resistor.
+     	Jika pengguna memilih menu 2, tampilkan informasi program beserta rumus perhitungan rangkaian resistor seri.
 	    Jika pengguna memilih menu 1 atau 2, tampilkan kembali menu utama agar pengguna dapat memilih proses berikutnya.
 	    Jika pengguna memilih menu 3, akhiri perulangan dan hentikan program.
-17.Selesai.
+17.	Selesai.
 
  Flowchart
  <img width="953" height="1454" alt="image" src="https://github.com/user-attachments/assets/bbcc50b6-3273-4f67-a126-95db451ac25d" />
