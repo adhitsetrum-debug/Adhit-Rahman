@@ -10,38 +10,37 @@ Berdasarkan hal tersebut, dibuatlah program Analisis Rangkaian Resistor Seri men
 
 Algoritma
 
-Mulai.
-Deklarasikan variabel yang digunakan, yaitu pilihan, jumlahResistor, resistor[], totalResistansi, teganganSumber, dan arus.
-Tampilkan menu utama program yang terdiri dari:
-Menu 1: Menghitung rangkaian resistor seri.
-Menu 2: Menampilkan informasi program.
-Menu 3: Keluar dari program.
-Masukkan pilihan menu dari pengguna.
-Periksa pilihan menu yang dimasukkan:
-Jika memilih menu 1, lanjutkan ke proses perhitungan.
-Jika memilih menu 2, tampilkan informasi dan rumus rangkaian resistor seri.
-Jika memilih menu 3, tampilkan pesan bahwa program selesai, kemudian akhiri program.
-Jika pilihan tidak sesuai, tampilkan pesan bahwa pilihan tidak valid.
-Jika pengguna memilih menu 1, masukkan jumlah resistor yang akan dihitung.
-Periksa jumlah resistor. Jika jumlah kurang dari 1 atau lebih dari 20, tampilkan pesan kesalahan dan minta pengguna memasukkan jumlah kembali.
-Siapkan tempat penyimpanan nilai resistor dalam bentuk array sesuai jumlah yang dimasukkan.
-Atur nilai awal resistansi total menjadi 0.
-Masukkan nilai setiap resistor secara berurutan, mulai dari resistor pertama hingga resistor terakhir.
-Periksa setiap nilai resistor. Jika nilai kurang dari atau sama dengan 0, tampilkan pesan kesalahan dan minta pengguna memasukkan nilai kembali.
-Tambahkan setiap nilai resistor ke dalam resistansi total menggunakan perulangan.
-Setelah semua nilai resistor dimasukkan, masukkan nilai tegangan sumber.
-Periksa nilai tegangan sumber. Jika nilai kurang dari atau sama dengan 0, tampilkan pesan kesalahan dan minta pengguna memasukkan nilai kembali.
-Hitung kuat arus rangkaian menggunakan rumus:
-I=V/R_"total"  
-Hitung tegangan pada setiap resistor menggunakan rumus:
-V_n=I×R_n
-Tampilkan hasil perhitungan berupa jumlah resistor, nilai setiap resistor, resistansi total, tegangan sumber, kuat arus, dan tegangan pada masing-masing resistor.
-Jika pengguna memilih menu 2, tampilkan informasi program beserta rumus perhitungan rangkaian resistor seri.
-Jika pengguna memilih menu 1 atau 2, tampilkan kembali menu utama agar pengguna dapat memilih proses berikutnya.
-Jika pengguna memilih menu 3, akhiri perulangan dan hentikan program.
-Selesai.
+1. Mulai.
+2. Deklarasikan variabel yang digunakan, yaitu pilihan, jumlahResistor, resistor[], totalResistansi, teganganSumber, dan arus.
+3. Tampilkan menu utama program yang terdiri dari:
+      Menu 1: Menghitung rangkaian resistor seri.
+	     Menu 2: Menampilkan informasi program.
+	     Menu 3: Keluar dari program.
+4. Masukkan pilihan menu dari pengguna.
+5. Periksa pilihan menu yang dimasukkan:
+	     Jika memilih menu 1, lanjutkan ke proses perhitungan.
+	     Jika memilih menu 2, tampilkan informasi dan rumus rangkaian resistor seri.
+	     Jika memilih menu 3, tampilkan pesan bahwa program selesai, kemudian akhiri program.
+	     Jika pilihan tidak sesuai, tampilkan pesan bahwa pilihan tidak valid.
+	     Jika pengguna memilih menu 1, masukkan jumlah resistor yang akan dihitung.
+6. Periksa jumlah resistor. Jika jumlah kurang dari 1 atau lebih dari 20, tampilkan pesan kesalahan dan minta pengguna memasukkan jumlah kembali.
+7. Siapkan tempat penyimpanan nilai resistor dalam bentuk array sesuai jumlah yang dimasukkan.
+8. Atur nilai awal resistansi total menjadi 0.
+9. Masukkan nilai setiap resistor secara berurutan, mulai dari resistor pertama hingga resistor terakhir.
+10.Periksa setiap nilai resistor. Jika nilai kurang dari atau sama dengan 0, tampilkan pesan kesalahan dan minta pengguna memasukkan nilai kembali.
+11.Tambahkan setiap nilai resistor ke dalam resistansi total menggunakan perulangan.
+12.Setelah semua nilai resistor dimasukkan, masukkan nilai tegangan sumber.
+13.Periksa nilai tegangan sumber. Jika nilai kurang dari atau sama dengan 0, tampilkan pesan kesalahan dan minta pengguna memasukkan nilai kembali.
+14.Hitung kuat arus rangkaian menggunakan rumus:
+                  I=V/R"total"  
+15.Hitung tegangan pada setiap resistor menggunakan rumus:
+                   Vn=I×Rn
+16.Tampilkan hasil perhitungan berupa jumlah resistor, nilai setiap resistor, resistansi total, tegangan sumber, kuat arus, dan tegangan pada masing-masing resistor.
+     Jika pengguna memilih menu 2, tampilkan informasi program beserta rumus perhitungan rangkaian resistor seri.
+	    Jika pengguna memilih menu 1 atau 2, tampilkan kembali menu utama agar pengguna dapat memilih proses berikutnya.
+	    Jika pengguna memilih menu 3, akhiri perulangan dan hentikan program.
+17.Selesai.
 
-Flowchart
-<img width="953" height="1454" alt="image" src="https://github.com/user-attachments/assets/d965f444-d81b-4691-99b6-8c661273877b" />
+ Flowchart
+ <img width="953" height="1454" alt="image" src="https://github.com/user-attachments/assets/bbcc50b6-3273-4f67-a126-95db451ac25d" />
 
- 
