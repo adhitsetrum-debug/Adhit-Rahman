@@ -8,7 +8,7 @@ Seiring dengan perkembangan teknologi, bahasa pemrograman Java dapat dimanfaatka
 
 Berdasarkan hal tersebut, dibuatlah program Analisis Rangkaian Resistor Seri menggunakan bahasa pemrograman Java. Program ini dirancang untuk menerima masukan berupa jumlah resistor, nilai setiap resistor, dan tegangan sumber. Selanjutnya, program akan menghitung resistansi total, kuat arus rangkaian, serta tegangan pada masing-masing resistor. Program juga dilengkapi dengan menu informasi, validasi input, dan perulangan menu agar pengguna dapat melakukan perhitungan kembali tanpa harus menjalankan ulang program. Dengan adanya program ini, diharapkan proses pembelajaran mengenai rangkaian resistor seri menjadi lebih mudah dipahami serta dapat meningkatkan pemahaman dalam penerapan algoritma dan pemrograman.
 
-Algoritma
+Algoritma Analisis Rangkaian Resistor Seri
 
 1.	Mulai.
 2.	Deklarasikan variabel yang digunakan, yaitu pilihan, jumlahResistor, resistor[], totalResistansi, teganganSumber, dan arus.
