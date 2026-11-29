@@ -13,9 +13,9 @@ Algoritma Analisis Rangkaian Resistor Seri
 1.	Mulai.
 2.	Deklarasikan variabel yang digunakan, yaitu pilihan, jumlahResistor, resistor[], totalResistansi, teganganSumber, dan arus.
 3.	Tampilkan menu utama program yang terdiri dari:
-    	Menu 1: Menghitung rangkaian resistor seri.
-		Menu 2: Menampilkan informasi program.
-		Menu 3: Keluar dari program.
+		◉ Menu 1: Menghitung rangkaian resistor seri.
+		◉ Menu 2: Menampilkan informasi program.
+		◉ Menu 3: Keluar dari program.
 5.	Masukkan pilihan menu dari pengguna.
 6.	Periksa pilihan menu yang dimasukkan:
 		Jika memilih menu 1, lanjutkan ke proses perhitungan.
@@ -32,9 +32,9 @@ Algoritma Analisis Rangkaian Resistor Seri
 14.	Setelah semua nilai resistor dimasukkan, masukkan nilai tegangan sumber.
 15.	Periksa nilai tegangan sumber. Jika nilai kurang dari atau sama dengan 0, tampilkan pesan kesalahan dan minta pengguna memasukkan nilai kembali.
 16.	Hitung kuat arus rangkaian menggunakan rumus:
-I=V/R"total"  
+		I=V/R"total"  
 17.	Hitung tegangan pada setiap resistor menggunakan rumus:
-Vn=I×Rn
+		Vn=I×Rn
 18.	Tampilkan hasil perhitungan berupa jumlah resistor, nilai setiap resistor, resistansi total, tegangan sumber, kuat arus, dan tegangan pada masing-masing resistor.
 19.	Jika pengguna memilih menu 2, tampilkan informasi program beserta rumus perhitungan rangkaian resistor seri.
 20.	Jika pengguna memilih menu 1 atau 2, tampilkan kembali menu utama agar pengguna dapat memilih proses berikutnya.
