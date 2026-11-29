@@ -14,11 +14,11 @@ Algoritma Analisis Rangkaian Resistor Seri
 2.	Deklarasikan variabel yang digunakan, yaitu pilihan, jumlahResistor, resistor[], totalResistansi, teganganSumber, dan arus.
 3.	Tampilkan menu utama program yang terdiri dari:
    
-		◉ Menu 1: Menghitung rangkaian resistor seri.
+	  ◉ Menu 1: Menghitung rangkaian resistor seri.
 
-		◉ Menu 2: Menampilkan informasi program.
+	  ◉ Menu 2: Menampilkan informasi program.
 
-		◉ Menu 3: Keluar dari program.
+	  ◉ Menu 3: Keluar dari program.
 5.	Masukkan pilihan menu dari pengguna.
 6.	Periksa pilihan menu yang dimasukkan:
 	
